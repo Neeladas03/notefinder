@@ -1,0 +1,19 @@
+Week 2: Loops & Data Structures
+Loops:
+
+while True: runs indefinitely until hitting break; continue skips straight to the next iteration.
+
+for item in sequence: iterates directly over lists, strings, dictionaries, or range(n).
+
+Lists (list):
+
+Ordered, mutable collections: names = []
+
+Key operations: names.append(x), len(names), sorted(names), indexing (names[0]), and slicing (sys.argv[1:]).
+
+Dictionaries (dict):
+
+Key-value mappings: menu = {"Taco": 3.00, "Bowl": 8.50}
+
+Safe lookup & counting: groceries[item] = groceries.get(item, 0) + 1 (avoids KeyError when a key doesn't exist yet).
+

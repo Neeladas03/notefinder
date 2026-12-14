@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated cache: rebuilt automatically from notes/ on first run
+index.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

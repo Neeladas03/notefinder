@@ -1,0 +1,24 @@
+Week 1: Conditionals
+Comparison & Boolean Operators:
+
+Comparisons: ==, !=, <, <=, >, >=
+
+Logical combinators: and, or, not
+
+Membership check: in (e.g., if item in menu:)
+
+Branching (if / elif / else & match):
+
+Use if / elif / else for range checks and multi-condition logic.
+
+Use match / case with | to match exact discrete values cleanly.
+
+Python
+match status:
+    case 200 | 201:
+        print("OK")
+    case 404:
+        print("Not Found")
+    case _:
+        print("Other")
+

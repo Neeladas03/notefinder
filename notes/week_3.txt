@@ -1,0 +1,27 @@
+Week 3: Exceptions
+Handling Runtime Errors (try / except):
+
+Prevent crashes from bad user input or end-of-file signals by catching specific exceptions instead of bare except:.
+
+ValueError: Raised when type conversion fails (e.g., int("cat")) or .index() / .split() unpacking fails.
+
+ZeroDivisionError: Raised when dividing by 0.
+
+IndexError: Raised when accessing a list index out of range (e.g., sys.argv[1] when no argument was passed).
+
+KeyError: Raised when accessing a missing dictionary key via d[key].
+
+EOFError: Raised when the user signals End-of-File (Ctrl + Z then Enter on Windows; Ctrl + D on macOS/Linux/Codespaces).
+
+Raising Custom Exceptions:
+
+Use raise ValueError inside helper functions (like generate_integer(level)) to signal invalid arguments to callers.
+
+Python
+while True:
+    try:
+        x = int(input("Number: "))
+        break
+    except ValueError:
+        pass
+

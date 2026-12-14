@@ -1,0 +1,29 @@
+Week 0: Functions & Variables
+Core I/O & Strings:
+
+input("Prompt: ") always returns a str.
+
+Clean and format text with .strip() (removes leading/trailing whitespace), .lower(), .upper(), .title(), and .split("/").
+
+f-strings: f"Total: ${cost:,.2f}" formats numbers with thousands separators (,) and fixed decimal places (.2f), or zero-padded integers (f"{month:02}").
+
+Numbers & Type Casting:
+
+Convert strings using int() and float().
+
+Math operators: +, -, *, / (true division), // (floor division), % (modulo/remainder), ** (exponent).
+
+round(number, ndigits) rounds to the nearest integer or decimal place.
+
+Custom Functions:
+
+Define functions with def name(param): and send back values with return.
+
+Python
+def main():
+    name = input("Name: ").strip().title()
+    print(f"Hello, {name}")
+
+if __name__ == "__main__":
+    main()
+

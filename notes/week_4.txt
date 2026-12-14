@@ -1,0 +1,38 @@
+Week 4: Libraries, CLI Arguments & APIs
+Modules & Packages:
+
+import random (use random.choice(seq), random.randint(a, b) — inclusive on both ends).
+
+from statistics import mean imports specific functions directly.
+
+Install third-party packages from PyPI in PowerShell using python -m pip install <package> (emoji, pyfiglet, inflect, requests).
+
+Module Shadowing Rule: Never name your script after a module you import (e.g., never name a file emoji.py or random.py).
+
+__name__ Guard: if __name__ == "__main__": main() ensures main() runs only when the file is executed directly, not when imported.
+
+Command-Line Arguments (sys):
+
+sys.argv is a list of strings passed in the terminal (sys.argv[0] is always the filename).
+
+sys.exit("Error message") terminates the program early and prints an error.
+
+Web APIs & JSON (requests):
+
+Fetch live web data with requests.get(url), verify HTTP status with response.raise_for_status(), parse JSON into Python dicts/lists via response.json(), and catch network errors with except requests.RequestException:.
+
+Python
+import sys
+import requests
+
+if len(sys.argv) != 2:
+    sys.exit("Missing argument")
+
+try:
+    res = requests.get("https://api.example.com/data")
+    res.raise_for_status()
+    data = res.json()
+except requests.RequestException:
+    sys.exit("Request failed")
+
+Neeladhasan
